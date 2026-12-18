@@ -1,0 +1,11 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.5,
+  "best_f1_threshold": 0.6,
+  "metrics": {
+    "Precision": 0.5076,
+    "Recall": 0.7995,
+    "F1": 0.621,
+    "ROC-AUC": 0.8494
+  }
+}
